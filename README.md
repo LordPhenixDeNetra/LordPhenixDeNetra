@@ -4,7 +4,7 @@
 
 <a href="https://github.com/LordPhenixDeNetra"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=FF6B35&center=true&vCenter=true&width=760&lines=Ing%C3%A9nieur+Syst%C3%A8mes+d%27Information+R%C3%A9partis;Rust+%C2%B7+Go+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Java;IA+%2F+ML+%C2%B7+AR+%C2%B7+VR+%C2%B7+MR+%C2%B7+XR;Infra+souveraine+%26+s%C3%A9curit%C3%A9;Du+code+qui+tient+en+production." alt="Typing SVG"/></a>
 
-<a href="https://netrathior.site"><img src="https://img.shields.io/badge/netrathior.site-111?style=flat-square&logo=googlechrome&logoColor=FF6B35" alt="Portfolio"/></a>
+<a href="https://portfolio-3a362.web.app"><img src="https://img.shields.io/badge/netrathior.site-111?style=flat-square&logo=googlechrome&logoColor=FF6B35" alt="Portfolio"/></a>
 <a href="mailto:netratior@gmail.com"><img src="https://img.shields.io/badge/netratior@gmail.com-111?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/moussa-thior-699500195/"><img src="https://img.shields.io/badge/Moussa_Thior-111?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
 <a href="https://twitter.com/N_THIOR"><img src="https://img.shields.io/badge/@N__THIOR-111?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
